@@ -1,0 +1,6 @@
+{
+  "name": "Tuft — Kids' Organic Clothing Studio",
+  "description": "A tactile children's clothing store featuring a spring-driven 3D garment ring, fabric magnifying lens, and grow-along draggable height chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
